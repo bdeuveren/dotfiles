@@ -10,7 +10,7 @@
 # - macOS: Homebrew must be installed                 #
 # - Arch/Ubuntu: Standard package manager             #
 #                                                     #
-# Author: Dennis Bakhuis                              #
+# Author: Dennis Bakhuis/Bert van Deuveren            #
 # Date: 2026-04-17                                    #
 #                                                     #
 # Based on: https://github.com/dennisbakhuis/dotfiles #
@@ -164,10 +164,10 @@ fi
 source $MAIN_INSTALL_SCRIPTS/homebrew.sh        # 1-MAC: Homebrew (package manager)
 source $MAIN_INSTALL_SCRIPTS/git.sh             # 2-BOTH: Git (version control)
 source $MAIN_INSTALL_SCRIPTS/fish.sh            # 3-BOTH: Fish (shell)
+source $MAIN_INSTALL_SCRIPTS/fastfetch.sh       # 4-BOTH: Fastfetch (display detailed system information)
 source $MAIN_INSTALL_SCRIPTS/ssh.sh             # 6-BOTH: Ssh (secure shell)
 source $MAIN_INSTALL_SCRIPTS/tmux.sh            # 8-BOTH: Tmux (terminal multiplexer)
 source $MAIN_INSTALL_SCRIPTS/python_uv.sh       # 9-BOTH: uv (Python package manager)
-source $MAIN_INSTALL_SCRIPTS/claude.sh          # 12-BOTH: Claude Code (AI coding assistant)
 
 # Apply macOS defaults if on macOS
 if [ "$OS_TYPE" = "macos" ]; then

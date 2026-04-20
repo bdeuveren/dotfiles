@@ -12,7 +12,6 @@ dotfiles/
 ├── install_scripts/           # Individual component installers
 │   ├── fish.sh               # Shell installation
 │   ├── git.sh                # Git configuration
-│   ├── neovim.sh             # Neovim setup
 │   └── mac_gui_apps/         # macOS GUI applications
 ├── fish/                      # Fish shell config (symlinked to ~/.config/fish/)
 │   ├── config.fish
@@ -23,7 +22,6 @@ dotfiles/
 ├── nvim/                      # Neovim config (symlinked to ~/.config/nvim/)
 ├── tmux/                      # Tmux config (symlinked to ~/.tmux.conf)
 ├── ssh/                       # SSH config (symlinked to ~/.ssh/config)
-├── claude/                    # Claude Code settings (symlinked to ~/.claude/)
 ├── vscode/                    # VSCode settings (symlinked to ~/Library/Application Support/Code/User/)
 ├── alacritty/                 # Terminal emulator config (macOS/Linux specific)
 └── scripts/                   # Utility scripts (Azure, testing, etc.)
@@ -37,7 +35,6 @@ All configurations use **symlinks**:
 - Git: `~/.gitconfig` → `$DOTFILES_ROOT/git/gitconfig`
 - Neovim: `~/.config/nvim/` → `$DOTFILES_ROOT/nvim/`
 - Tmux: `~/.tmux.conf` → `$DOTFILES_ROOT/tmux/tmux.conf`
-- Claude: `~/.claude/settings.json` → `$DOTFILES_ROOT/claude/settings.json`
 - VSCode: `~/Library/Application Support/Code/User/settings.json` → `$DOTFILES_ROOT/vscode/settings.json`
 - Alacritty: Platform-specific (`.macos.toml` or `.linux.toml`)
 
